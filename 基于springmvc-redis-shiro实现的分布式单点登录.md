@@ -17,5 +17,5 @@
  请求路径：localhost:9999/authorize?url=/civism/index.html
  效果：验证该用户是否拥有/civism/index.html的请求权限
  返回结果：
-       成功:{"success":true}
-       失败:{"errorCode": "C10","errorMsg": "登陆过期","success": false}
+       成功:`{"success":true}`
+       失败:`{"errorCode": "C10","errorMsg": "登陆过期","success": false}`
