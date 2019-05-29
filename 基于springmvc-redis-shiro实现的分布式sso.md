@@ -21,9 +21,13 @@
        失败:`{"errorCode": "C10","errorMsg": "登陆过期","success": false}`
 * 用途：在需要接入sso项目里面，添加filter，拦截所有请求后端的数据接口，先走该接口判断是否由权限，达到鉴权的目的
 # 获取菜单
+ 如果菜单是根据用户权限来渲染的：
   * 请求路径：localhost:9999/login/getMenus?hostName=www.baidu.com&callback=getMenus
   * 效果：获取该网站的菜单
   * 返回结果：jsonp格式
+如果菜单对于所有用户来说都是一样：
+  * 前端写死
+  * 后端固定返回  两种方式选择其中一个就行
 # 说明
 1. 选用login下面接口都是支持跨域，选择的是jsonp方式，如果不需要跨域，是不需要callback参数以及返回格式可以是json
 2. token是登录成功后返回，时间限制30分钟，数据请求是会刷新token的有效期
